@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a; 
+    color: #f8fafc;
+    padding-bottom: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+.ticker-wrapper {
+    background-color: #020617;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 10px 0;
+    border-bottom: 2px solid #22c55e;
+}
+
+.ticker {
+    display: inline-block;
+    animation: rolarLetreiro 20s linear infinite;
+}
+
+.ticker-item {
+    display: inline-block;
+    margin-right: 50px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+@keyframes rolarLetreiro {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}
+
+
+header {
+    margin: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+header h1 span {
+    color: #22c55e; 
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+
+.card {
+    background-color: #1e293b;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    border: 1px solid #334155;
+    transition: transform 0.3s ease, border-color 0.3s ease; 
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #22c55e;
+}
+
+.card-header {
+    border-bottom: 1px solid #334155;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h2 {
+    font-size: 1.2rem;
+    color: #f1f5f9;
+}
+
+.location {
+    font-size: 0.85rem;
+    background-color: #334155;
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: #cbd5e1;
+}
+
+ 
+.temp-principal {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.temp-principal h3 {
+    font-size: 3rem;
+    color: #38bdf8; 
+}
+
+.previsao-semana {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    background-color: #111827;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.dia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+  
+.tabela-cotacoes {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-cotacoes th, .tabela-cotacoes td {
+    padding: 12px 8px;
+    text-align: left;
+}
+
+.tabela-cotacoes th {
+    color: #64748b;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #334155;
+}
+
+.tabela-cotacoes td {
+    border-bottom: 1px solid #334155;
+    font-size: 0.95rem;
+}
+
+.alta { color: #4ade80; }
+.baixa { color: #f87171; }
+
+ 
+.alerta-inteligente {
+    background: linear-gradient(135deg, #7c2d12 0%, #451a03 100%); 
+    border: 1px solid #ea580c;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+    animation: pulsarAlerta 2s infinite ease-in-out;
+}
+
+.alerta-icone {
+    font-size: 2rem;
+}
+
+.alerta-texto h3 {
+    color: #fdba74;
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.alerta-texto p {
+    color: #fed7aa;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+@keyframes pulsarAlerta {
+    0% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(234, 88, 12, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0); }
+}
